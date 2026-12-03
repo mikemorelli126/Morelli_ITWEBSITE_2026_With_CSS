@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Michael's IT portfolio showcasing skills, projects, and career development.">
+    <meta name="description" content="Michael's IT portfolio featuring his studies, web development coursework, and interest in technical support.">
     <title>Home | Michael's IT Portfolio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,7 +17,7 @@
         <div class="header-inner">
             <p class="eyebrow">IT PORTFOLIO</p>
             <h1>Michael's IT Portfolio</h1>
-            <p id="banner-description1" class="banner-description">Welcome to my personal portfolio website.</p>
+            <p class="banner-description">Learning, building, and solving problems through technology.</p>
         </div>
     </header>
     <nav class="site-nav" aria-label="Main navigation">
@@ -31,61 +31,76 @@
         </div>
     </nav>
     <main id="main-content" class="page-content">
-        <div class="page-intro">
-            <p class="eyebrow">WELCOME</p>
-            <h2>Building skills. Solving problems.</h2>
-            <p>This website showcases my IT skills and projects.</p>
-        </div>
-        <div class="content-grid">
-            <section class="content-card" aria-labelledby="section-1">
-                <h2 id="section-1">Welcome</h2>
-                <p>This website showcases my IT skills and projects.</p>
-            </section>
-            <section class="content-card" aria-labelledby="section-2">
-                <h2 id="section-2">My Skills</h2>
-                <h3>Web Development</h3>
-                <p>I will learn HTML, CSS, &amp; JavaScript.</p>
-                <h3>Information Technology</h3>
-                <p>I will develop customer support &amp; computer troubleshooting skills.</p>
-            </section>
-        </div>
+        <section class="hero-panel" aria-labelledby="welcome-heading">
+            <div class="hero-copy">
+                <p class="eyebrow">WELCOME</p>
+                <h2 id="welcome-heading">Building skills. Solving problems.</h2>
+                <p>I'm Michael, an information technology student developing practical skills in web development, computer technology, and technical support. This portfolio documents what I'm learning and the projects I complete along the way.</p>
+                <div class="hero-actions">
+                    <a class="text-button" href="projects.html">Explore my projects</a>
+                    <a class="text-link" href="about.html">More about me</a>
+                </div>
+            </div>
+            <img class="profile-image" src="IMG_0035.jpeg" alt="Michael outdoors wearing a dark hoodie">
+        </section>
+
+        <section class="content-section" aria-labelledby="skills-heading">
+            <div class="section-heading">
+                <p class="eyebrow">WHAT I'M DEVELOPING</p>
+                <h2 id="skills-heading">Skills and interests</h2>
+            </div>
+            <div class="content-grid content-grid--three">
+                <article class="content-card">
+                    <h3>Web development</h3>
+                    <p>Building pages with semantic HTML, responsive CSS, and JavaScript interactions. I am learning how structure, design, and behavior work together in a complete website.</p>
+                </article>
+                <article class="content-card">
+                    <h3>IT support</h3>
+                    <p>Developing a foundation in computer troubleshooting, hardware, software, and helping people work through everyday technology problems.</p>
+                </article>
+                <article class="content-card">
+                    <h3>Creative technology</h3>
+                    <p>My interest in computers also connects with music production and audio technology, where software, equipment, and problem-solving meet.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="workspace-panel" aria-labelledby="workspace-heading">
+            <img src="IMG_0089.jpeg" alt="Laptop workstation displaying CodePen coursework" loading="lazy">
+            <div>
+                <p class="eyebrow">LEARNING IN PRACTICE</p>
+                <h2 id="workspace-heading">A look at my workspace</h2>
+                <p>This is the computer I use to work on coursework, practice coding, and build projects. The work shown in this portfolio reflects my learning process and hands-on practice.</p>
+            </div>
+        </section>
 
         <section class="content-card interaction-lab" aria-labelledby="interaction-heading">
             <p class="eyebrow">JAVASCRIPT DEMO</p>
             <h2 id="interaction-heading">Interactive Web Page</h2>
-            <p>These examples demonstrate JavaScript event listeners, live input styling, and dynamic DOM updates.</p>
-
+            <p>Try these small demonstrations of JavaScript event listeners and dynamic page updates.</p>
             <div class="interaction-example">
-                <h3>1. Button changes page content</h3>
-                <p id="message-output" aria-live="polite">Click the button to display a new message.</p>
+                <h3>Change the message</h3>
+                <p id="message-output" aria-live="polite">Select the button to display a new message.</p>
                 <button class="interaction-button" id="message-button" type="button">Change Message</button>
             </div>
-
             <div class="interaction-example">
-                <h3>2. Live style changes while typing</h3>
+                <h3>Live text preview</h3>
                 <label for="live-input">Type something below:</label>
                 <input class="interaction-input" id="live-input" type="text" placeholder="Your text changes the preview..." maxlength="80">
-                <div class="live-preview" id="live-preview" aria-live="polite">
-                    <p id="preview-text">Your live preview will appear here.</p>
-                </div>
+                <div class="live-preview" id="live-preview" aria-live="polite"><p id="preview-text">Your live preview will appear here.</p></div>
             </div>
-
             <div class="interaction-example">
-                <h3>3. Dynamic list</h3>
-                <p>Add items to your list. You can remove an item with its Remove button.</p>
+                <h3>Build a list</h3>
+                <p>Add an item, then remove it using its Remove button.</p>
                 <form class="list-form" id="item-form">
                     <label class="visually-hidden" for="item-input">New list item</label>
                     <input class="interaction-input" id="item-input" type="text" placeholder="Enter a list item" maxlength="80" required>
                     <button class="interaction-button" type="submit">Add Item</button>
                 </form>
-                <ul class="dynamic-list" id="dynamic-list" aria-live="polite">
-                    <li class="list-empty" id="list-empty">Your list is empty. Add your first item!</li>
-                </ul>
+                <ul class="dynamic-list" id="dynamic-list" aria-live="polite"><li class="list-empty" id="list-empty">Your list is empty. Add your first item!</li></ul>
             </div>
         </section>
     </main>
-    <footer class="site-footer">
-        <p>Copyright 2026 Michael's IT Portfolio</p>
-    </footer>
+    <footer class="site-footer"><p>Copyright 2026 Michael's IT Portfolio</p></footer>
 </body>
 </html>
