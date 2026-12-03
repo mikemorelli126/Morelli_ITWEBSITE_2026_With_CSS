@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Learn about Michael's background, education, career goals, and contact information.">
-    <title>About/Contact | Michael's IT Portfolio</title>
+    <meta name="description" content="Learn about Michael's information technology studies, interests, career direction, and contact details.">
+    <title>About | Michael's IT Portfolio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
@@ -17,71 +17,65 @@
         <div class="header-inner">
             <p class="eyebrow">GET TO KNOW ME</p>
             <h1>About Me</h1>
-            <p id="banner-description3" class="banner-description">Learn more about my background and goals.</p>
+            <p class="banner-description">My background, interests, and direction in technology.</p>
         </div>
     </header>
     <nav class="site-nav" aria-label="Main navigation">
-        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
-            <span aria-hidden="true">&#9776;</span> <span>Menu</span>
-        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation"><span aria-hidden="true">&#9776;</span> <span>Menu</span></button>
         <div class="nav-links" id="primary-navigation">
-            <a href="index.html" >Home</a>
-            <a href="projects.html" >Projects/Work</a>
+            <a href="index.html">Home</a>
+            <a href="projects.html">Projects/Work</a>
             <a href="about.html" aria-current="page">About/Contact</a>
         </div>
     </nav>
     <main id="main-content" class="page-content">
-        <div class="page-intro">
-            <p class="eyebrow">ABOUT &amp; CONTACT</p>
-            <h2>A little about my path</h2>
-            <p>My background, education, and professional goals.</p>
-        </div>
-        <div class="content-grid">
-            <section class="content-card" aria-labelledby="section-1">
-                <h2 id="section-1">Who I Am</h2>
-                <p>This section would include a summary of who I am personally and professionally.</p>
-            </section>
-            <section class="content-card" aria-labelledby="section-2">
-                <h2 id="section-2">My Education and Career Goals</h2>
-                <p>This section would showcase my ASIT Degree, my high school diploma, and my certification in sound engineering.</p>
-                <h3>Career Goals</h3>
-                <p>This section would be some of my career-based aspirations. I would also subtly weave in why someone should hire me.</p>
-            </section>
-            <section class="content-card" aria-labelledby="section-3">
-                <h2 id="section-3">Contact Me</h2>
-                <p>Email: <a href="mailto:mikemorelli126@gmail.com">mikemorelli126@gmail.com</a></p>
-                <p>Phone: <a href="tel:+15392927622">539-292-7622</a></p>
-                <p>Complete the form below to validate a message.</p>
-                <form id="contact-form" novalidate>
-                    <div class="form-field">
-                        <label for="name">Name</label>
-                        <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
-                        <p class="field-error" id="name-error" aria-live="polite"></p>
-                    </div>
-                    <div class="form-field">
-                        <label for="email">Email</label>
-                        <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
-                        <p class="field-error" id="email-error" aria-live="polite"></p>
-                    </div>
-                    <div class="form-field">
-                        <label for="message">Message</label>
-                        <textarea id="message" name="message" rows="5" required aria-describedby="message-error"></textarea>
-                        <p class="field-error" id="message-error" aria-live="polite"></p>
-                    </div>
-                    <button class="form-submit" type="submit">Validate Message</button>
-                    <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-                </form>
-                <p class="form-note">This demonstration form validates your message but does not send or store it. Contact me directly by email or phone.</p>
-            </section>
-            <section class="content-card" id="github-profile" aria-labelledby="github-heading">
-                <h2 id="github-heading">My GitHub Profile</h2>
-                <p id="github-status" role="status" aria-live="polite">Loading live GitHub profile...</p>
-                <div id="github-details"></div>
-            </section>
+        <div class="about-layout">
+            <aside class="about-profile">
+                <img class="about-image" src="IMG_0054.jpeg" alt="Michael seated indoors wearing a dark collared shirt">
+                <p class="eyebrow">ABOUT MICHAEL</p>
+                <h2>Curious by nature. Practical by approach.</h2>
+                <p>I enjoy learning how technology works and finding ways to make it useful.</p>
+            </aside>
+            <div class="about-content">
+                <section class="content-card" aria-labelledby="story-heading">
+                    <h2 id="story-heading">My story</h2>
+                    <p>I'm studying information technology and building a foundation for a career in technical support. I enjoy hands-on learning: trying something, understanding why it works, and working through problems when it doesn't.</p>
+                    <p>Alongside IT, I have an interest in music production and audio technology. Working with creative software has strengthened my curiosity about computers, digital tools, and the systems behind them.</p>
+                </section>
+                <section class="content-card" aria-labelledby="education-heading">
+                    <h2 id="education-heading">Education and development</h2>
+                    <p>I'm completing IT coursework through Campus EDU. My current learning includes web page structure with HTML, responsive styling with CSS, and interactive behavior with JavaScript.</p>
+                    <p>I also bring a high school diploma and sound engineering certification, which reflect my interest in continuing to learn across technical and creative fields.</p>
+                </section>
+                <section class="content-card" aria-labelledby="goals-heading">
+                    <h2 id="goals-heading">Career direction</h2>
+                    <p>My goal is to grow into an IT support role where I can help people solve technology problems, maintain equipment, and keep everyday systems working reliably. I am particularly interested in the possibility of supporting technology in a school environment.</p>
+                    <p>This portfolio is a record of my progress. I plan to keep adding projects as I develop my skills and gain experience.</p>
+                </section>
+                <section class="content-card" aria-labelledby="contact-heading">
+                    <h2 id="contact-heading">Contact</h2>
+                    <p>You can reach me by email or telephone:</p>
+                    <p><strong>Email:</strong> <a href="mailto:mikemorelli126@gmail.com">mikemorelli126@gmail.com</a></p>
+                    <p><strong>Phone:</strong> <a href="tel:+15392927622">539-292-7622</a></p>
+                    <p>Use the form below to try the client-side validation demonstration. It does not send or store messages.</p>
+                    <form id="contact-form" novalidate>
+                        <div class="form-field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error"><p class="field-error" id="name-error" aria-live="polite"></p></div>
+                        <div class="form-field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error"><p class="field-error" id="email-error" aria-live="polite"></p></div>
+                        <div class="form-field"><label for="message">Message</label><textarea id="message" name="message" rows="5" required aria-describedby="message-error"></textarea><p class="field-error" id="message-error" aria-live="polite"></p></div>
+                        <button class="form-submit" type="submit">Validate Message</button>
+                        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                    </form>
+                    <p class="form-note">This is a front-end demonstration only. To contact me, please use the email or phone details above.</p>
+                </section>
+                <section class="content-card" id="github-profile" aria-labelledby="github-heading">
+                    <h2 id="github-heading">GitHub profile</h2>
+                    <p id="github-status" role="status" aria-live="polite">Loading public GitHub profile...</p>
+                    <div id="github-details"></div>
+                    <p><a href="https://github.com/mikemorelli126" target="_blank" rel="noopener noreferrer">Visit my GitHub profile</a></p>
+                </section>
+            </div>
         </div>
     </main>
-    <footer class="site-footer">
-        <p>Copyright 2026 Michael's IT Portfolio</p>
-    </footer>
+    <footer class="site-footer"><p>Copyright 2026 Michael's IT Portfolio</p></footer>
 </body>
 </html>
